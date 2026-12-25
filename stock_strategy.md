@@ -282,3 +282,4 @@
 - 12-24 13:38 ET full check (after 13:00 early close, no scan): flat, no open orders, $0.09 BP, $0 realized today/week. Regular-session closes: SPY 740.11 (+0.77%), NXE 7.41 YELLOW, NTSK 40.00 YELLOW (extended +17%), FRSH 10.445 RED. No trades today. AVAX untouched.
 - 12-24 14:38 ET full check (market closed since 13:00 early close, no scan): flat, no open orders, $0.09 BP, $0 realized. Watchlist unchanged from 13:38 closes: NXE 7.41 YELLOW, NTSK 40.00 YELLOW (extended), FRSH 10.445 RED. AVAX untouched.
 - 12-24 15:38 ET full check (market closed since 13:00): flat, no open orders, $0.09 BP, $0 realized. Watchlist unchanged: NXE 7.41 YELLOW, NTSK 40.00 YELLOW, FRSH 10.445 RED. AVAX untouched. Next session Fri 12-26.
+- 12-25 09:38 ET full check (Christmas, market closed, no scan): flat, no open orders, $0.09 BP. Watchlist unchanged from 12-24 closes: NXE 7.41 YELLOW, NTSK 40.00 YELLOW, FRSH 10.445 RED. AVAX untouched. Next session Fri 12-26.
