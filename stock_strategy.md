@@ -284,3 +284,4 @@
 - 12-24 15:38 ET full check (market closed since 13:00): flat, no open orders, $0.09 BP, $0 realized. Watchlist unchanged: NXE 7.41 YELLOW, NTSK 40.00 YELLOW, FRSH 10.445 RED. AVAX untouched. Next session Mon 12-28 (12-26/27 is the weekend; earlier "Fri 12-26" notes were wrong).
 - 12-25 09:38 ET full check (Christmas, market closed, no scan): flat, no open orders, $0.09 BP. Watchlist unchanged from 12-24 closes: NXE 7.41 YELLOW, NTSK 40.00 YELLOW, FRSH 10.445 RED. AVAX untouched. Next session Mon 12-28 (12-26/27 is the weekend; earlier "Fri 12-26" notes were wrong).
 - 12-25 10:38 ET full check (Christmas, market closed, no scan): flat, no open orders, $0.09 BP. Watchlist unchanged (NXE YELLOW, NTSK YELLOW, FRSH RED). AVAX untouched. Next session Mon 12-28.
+- 12-25 11:38 ET full check (Christmas, market closed, no scan): flat, no open orders, $0.09 BP. Watchlist unchanged. AVAX untouched. Next session Mon 12-28.
