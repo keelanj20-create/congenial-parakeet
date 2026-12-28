@@ -289,3 +289,4 @@
 - 12-25 13:38 ET full check (Christmas, market closed, no scan): flat, no open orders, $0.09 BP. Watchlist unchanged. AVAX untouched. Next session Mon 12-28.
 - 12-25 14:38 ET full check (Christmas, market closed, no scan): flat, no open orders, $0.09 BP. Watchlist unchanged. AVAX untouched. Next session Mon 12-28.
 - 12-25 15:38 ET full check (Christmas, market closed, no scan): flat, no open orders, $0.09 BP. Watchlist unchanged. AVAX untouched. Next session Mon 12-28.
+- 12-28 09:38 ET full check (pre-open window, no scan): flat, no open orders, $0.09 BP. SPY 735.58 (-0.63%, above 20d 722.45 but down >0.5% -> entry filter would fail). 20d avgs refreshed thru 12-24: SPY 722.45, NXE 7.38, NTSK 34.80, FRSH 11.71. Watchlist: NXE 7.345 RED (below 20d), NTSK 39.46 YELLOW (+13% ext), FRSH 10.37 RED. AVAX untouched.
